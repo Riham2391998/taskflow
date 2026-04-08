@@ -1,0 +1,86 @@
+// TaskFlow — Dark Futuristic Design System
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&display=swap');
+
+// Quasar variables
+$primary: #6C63FF;
+$secondary: #FF6584;
+$accent: #43D9AD;
+$dark: #0F0F1A;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background: #0A0A14;
+  color: #E8E8F0;
+}
+
+// Custom scrollbar
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #0F0F1A; }
+::-webkit-scrollbar-thumb { background: #2D2D4E; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #6C63FF; }
+
+// Glassmorphism cards
+.glass-card {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+}
+
+// Glow effects
+.glow-primary { box-shadow: 0 0 20px rgba(108, 99, 255, 0.3); }
+.glow-accent  { box-shadow: 0 0 20px rgba(67, 217, 173, 0.3); }
+
+// Priority badge colors
+.priority-low    { color: #43D9AD; background: rgba(67,217,173,0.12); }
+.priority-medium { color: #FFB547; background: rgba(255,181,71,0.12); }
+.priority-high   { color: #FF6584; background: rgba(255,101,132,0.12); }
+
+// Status colors
+.status-todo        { color: #888; background: rgba(136,136,136,0.12); }
+.status-in_progress { color: #6C63FF; background: rgba(108,99,255,0.12); }
+.status-done        { color: #43D9AD; background: rgba(67,217,173,0.12); }
+
+// Mono font for tags & code
+.mono { font-family: 'DM Mono', monospace; }
+
+// Animated gradient text
+.gradient-text {
+  background: linear-gradient(135deg, #6C63FF, #FF6584, #43D9AD);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+// Task card hover
+.task-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(108, 99, 255, 0.2);
+  }
+}
+
+// Auth page background
+.auth-bg {
+  background: radial-gradient(ellipse at 20% 50%, rgba(108, 99, 255, 0.15) 0%, transparent 50%),
+              radial-gradient(ellipse at 80% 20%, rgba(255, 101, 132, 0.1) 0%, transparent 50%),
+              radial-gradient(ellipse at 50% 80%, rgba(67, 217, 173, 0.08) 0%, transparent 50%),
+              #0A0A14;
+}
+
+// Input overrides
+.q-field--dark .q-field__native { color: #E8E8F0 !important; }
+
+// Transition animations
+.fade-enter-active, .fade-leave-active { transition: opacity 0.3s ease; }
+.fade-enter-from, .fade-leave-to { opacity: 0; }
+
+.slide-up-enter-active { transition: all 0.3s ease; }
+.slide-up-enter-from { opacity: 0; transform: translateY(20px); }
